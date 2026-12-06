@@ -21,6 +21,10 @@ I built this project to solve real-world engineering challenges around running q
 ## Live Demo & Walkthrough
 
 A complete end-to-end video demonstration is included in this repository:
+
+https://github.com/user-attachments/assets/589dfd7b-442f-439d-a6d0-fe1d01e4d89d
+
+
 - **Demo Video:** [`offline llm demo.mp4`](./offline%20llm%20demo.mp4)
 
 ### What the Video Demonstrates
